@@ -1,0 +1,58 @@
+[
+  {
+    "file": "mgsx.csv",
+    "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "retrieved": "2026-12-12",
+    "ons_release": "2026-11-17",
+    "bytes": 15964,
+    "sha256": "d058f9cc72b74205ecce678e8e4fda0db6dfbcc7dcffba86681e672a8c71332a"
+  },
+  {
+    "file": "mgsc.csv",
+    "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsc/lms",
+    "retrieved": "2026-12-12",
+    "ons_release": "2026-11-17",
+    "bytes": 16765,
+    "sha256": "2d1417ac9a45cea5ef622ded4c16656e2c730579c1227e212b30b7d8cd53349d"
+  },
+  {
+    "file": "mgwy.csv",
+    "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgwy/lms",
+    "retrieved": "2026-12-12",
+    "ons_release": "2026-11-17",
+    "bytes": 10460,
+    "sha256": "9c08d58dbdb388af88b619ae9b60f51de1b830a9c1c9484fcf8d881737f2c2e9"
+  },
+  {
+    "file": "lf24.csv",
+    "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/lf24/lms",
+    "retrieved": "2026-12-12",
+    "ons_release": "2026-11-17",
+    "bytes": 16780,
+    "sha256": "c33d06e7a477b0a0aab2c9a9c945d78ea32440367667961eb78ea17e1763ec98"
+  },
+  {
+    "file": "lf2s.csv",
+    "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/timeseries/lf2s/lms",
+    "retrieved": "2026-12-12",
+    "ons_release": "2026-11-17",
+    "bytes": 16780,
+    "sha256": "9cddde00f0fe1a5fb998a406c4fb35a384d30beaca542d2693fd838e61c6a85e"
+  },
+  {
+    "file": "ap2y.csv",
+    "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+    "retrieved": "2026-12-12",
+    "ons_release": "2026-11-17",
+    "bytes": 7350,
+    "sha256": "2b1b2a26951783eb8a9dd21dfbf0e8a4bafce78014ece4e9dc9b2d1d8d02e474"
+  },
+  {
+    "file": "ons-terms-and-conditions.html",
+    "url": "https://www.ons.gov.uk/help/terms-conditions",
+    "retrieved": "2026-12-12",
+    "bytes": 131487,
+    "sha256": "34bb60069c3895425b01e1700a34a167dc29f497765ec4538d1c2dcd1d85ddb9",
+    "note": "script blocks emptied"
+  }
+]
