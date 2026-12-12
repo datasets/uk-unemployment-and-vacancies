@@ -18,7 +18,7 @@
   "licenses": [
     {
       "name": "OGL-UK-3.0",
-      "title": "Open Government Licence v3.0: \"Most content on this website is subject to Crown copyright protection and is published under the Open Government Licence (OGL)\" (ONS terms and conditions). Credit: Source: Office for National Statistics licensed under the Open Government Licence v.3.0.",
+      "title": "Open Government Licence v3.0: \"Most content on this website is subject to Crown copyright protection and is published under the Open Government Licence (OGL)\" (ONS terms and conditions). Credit: Source: Office for National Statistics licensed under the Open Government Licence v.3.0. Contains public sector information licensed under the Open Government Licence v3.0.",
       "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
     }
   ],
@@ -104,7 +104,7 @@
           {
             "name": "inactivity_rate_16_64",
             "type": "number",
-            "description": "People aged 16 to 64 neither in work nor looking for work (students, carers, long-term sick, early retired) as a percentage of everyone that age, seasonally adjusted. ONS series LF2S."
+            "description": "People aged 16 to 64 who are economically inactive (neither in work nor unemployed: not looking for work, or not available to start within two weeks; for example students, carers, the long-term sick and the early retired) as a percentage of everyone that age, seasonally adjusted. ONS series LF2S."
           },
           {
             "name": "vacancies_thousands",
@@ -224,7 +224,7 @@
     },
     {
       "name": "unemployed-per-vacancy",
-      "title": "There are 2.4 unemployed people for every vacancy, up from about one in mid-2022",
+      "title": "In July-September 2026 there were 2.4 unemployed people for every vacancy, up from about one in mid-2022",
       "description": "Unemployed people aged 16 and over divided by job vacancies, rolling three-month averages, April-June 2001 to July-September 2026. Office for National Statistics, series MGSC and AP2Y.",
       "resources": [
         "labour-market-monthly"
