@@ -215,8 +215,8 @@
             "x": "d",
             "y": "v",
             "text": "label",
-            "dx": 4,
-            "dy": -14,
+            "dx": 0,
+            "dy": -18,
             "textAnchor": "end"
           }
         ]
@@ -239,7 +239,11 @@
         "x": {
           "type": "utc",
           "label": null,
-          "tickFormat": "%Y"
+          "tickFormat": "%Y",
+          "domain": [
+            "2001-01-01",
+            "2026-12-31"
+          ]
         },
         "y": {
           "label": "Unemployed people per vacancy",
@@ -259,7 +263,13 @@
             "x": "period_end",
             "y": "unemployed_per_vacancy",
             "stroke": "#111827",
-            "tip": true
+            "tip": true,
+            "filter": [
+              {
+                "field": "vacancies_thousands",
+                "gt": 0
+              }
+            ]
           },
           {
             "type": "ruleY",
