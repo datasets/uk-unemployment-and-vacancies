@@ -129,7 +129,7 @@
   "views": [
     {
       "name": "unemployment-rate",
-      "title": "UK unemployment is 4.6%, up from 3.6% in 2022 but far below the 1980s peak of 11.9%",
+      "title": "UK unemployment was 4.6% in July-September 2026, up from 3.6% in 2022 but far below the 1980s peak of 11.9%",
       "description": "Unemployment rate, people aged 16 and over, rolling three-month averages, January-March 1971 to July-September 2026. Office for National Statistics, series MGSX.",
       "resources": [
         "labour-market-monthly"
