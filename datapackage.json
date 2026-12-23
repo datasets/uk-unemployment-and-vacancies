@@ -209,15 +209,31 @@
               {
                 "d": "2026-10-31",
                 "v": 4.7,
-                "label": "4.7%"
+                "label": "4.7% in Aug-Oct 2026"
               }
             ],
             "x": "d",
             "y": "v",
             "text": "label",
             "dx": 0,
-            "dy": -18,
+            "dy": -32,
             "textAnchor": "end"
+          },
+          {
+            "type": "dot",
+            "dateFields": [
+              "d"
+            ],
+            "staticData": [
+              {
+                "d": "2026-10-31",
+                "v": 4.7
+              }
+            ],
+            "x": "d",
+            "y": "v",
+            "fill": "#1d4ed8",
+            "r": 4
           }
         ]
       }
