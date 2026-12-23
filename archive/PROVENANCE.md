@@ -1,6 +1,6 @@
 # Provenance
 
-Retrieved 2026-12-12 with plain HTTPS GETs (no key or login) from the ONS time series CSV generator, `https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/<topic>/timeseries/<cdid>/lms`. Each file is stored byte for byte as `<cdid>.csv`; `sources.json` records each URL, size, SHA-256 and the ONS release date. All six files carry "Release date 17-11-2026" and "Next release 15 December 2026". The ONS labour market statistics (LMS) release of 17 November 2026 is the upstream version.
+Retrieved 2026-12-23 with plain HTTPS GETs (no key or login) from the ONS time series CSV generator, `https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/<topic>/timeseries/<cdid>/lms`. Each file is stored byte for byte as `<cdid>.csv`; `sources.json` records each URL, size, SHA-256 and the ONS release date. All six files carry "Release date 15-12-2026" and "Next release 19 January 2027". The ONS labour market statistics (LMS) release of 15 December 2026 is the upstream version.
 
 | File | ONS series | Notes |
 |---|---|---|
@@ -12,6 +12,6 @@ Retrieved 2026-12-12 with plain HTTPS GETs (no key or login) from the ONS time s
 | `ap2y.csv` | AP2Y vacancies, thousands, SA | Vacancy Survey, from 2001 |
 | `ons-terms-and-conditions.html` | ONS terms and conditions | Open Government Licence statement; `<script>` blocks emptied |
 
-Each CSV holds annual, quarterly and monthly rows. The build keeps the monthly rows, which are rolling three-month averages labelled by their middle month (`2026 AUG` = July to September 2026), and turns the label into the period. Not used: ONS series AP2Z (vacancies per 100 jobs), which ONS marks "superseded by N4JE".
+Each CSV holds annual, quarterly and monthly rows. The build keeps the monthly rows, which are rolling three-month averages labelled by their middle month (`2026 SEP` = August to October 2026), and turns the label into the period. Not used: ONS series AP2Z (vacancies per 100 jobs), which ONS marks "superseded by N4JE".
 
 `scripts/build.py` joins the six series on the period, computes unemployed per vacancy and checks that the first period is January to March 1971, periods are unique, rates are between 0 and 100 and vacancies are within 300,000 to 1.5 million.

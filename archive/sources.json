@@ -2,50 +2,50 @@
   {
     "file": "mgsx.csv",
     "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
-    "retrieved": "2026-12-12",
-    "ons_release": "2026-11-17",
-    "bytes": 15964,
-    "sha256": "d058f9cc72b74205ecce678e8e4fda0db6dfbcc7dcffba86681e672a8c71332a"
+    "retrieved": "2026-12-23",
+    "ons_release": "2026-12-15",
+    "bytes": 15980,
+    "sha256": "5aac0859cf5f1565a0dbad4e3ea69e8f004da928d3d8845f7ad347d1f09b2230"
   },
   {
     "file": "mgsc.csv",
     "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsc/lms",
-    "retrieved": "2026-12-12",
-    "ons_release": "2026-11-17",
-    "bytes": 16765,
-    "sha256": "2d1417ac9a45cea5ef622ded4c16656e2c730579c1227e212b30b7d8cd53349d"
+    "retrieved": "2026-12-23",
+    "ons_release": "2026-12-15",
+    "bytes": 16782,
+    "sha256": "643484f8d3e106642755f1bda528d3cb070ec9fd63b55fcc9052c7c8ecafef73"
   },
   {
     "file": "mgwy.csv",
     "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgwy/lms",
-    "retrieved": "2026-12-12",
-    "ons_release": "2026-11-17",
-    "bytes": 10460,
-    "sha256": "9c08d58dbdb388af88b619ae9b60f51de1b830a9c1c9484fcf8d881737f2c2e9"
+    "retrieved": "2026-12-23",
+    "ons_release": "2026-12-15",
+    "bytes": 10477,
+    "sha256": "1731cff04e1dd6fb2150dfe35eb39fde17db37d0ed97f596fe67736e7008d2e0"
   },
   {
     "file": "lf24.csv",
     "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/lf24/lms",
-    "retrieved": "2026-12-12",
-    "ons_release": "2026-11-17",
-    "bytes": 16780,
-    "sha256": "c33d06e7a477b0a0aab2c9a9c945d78ea32440367667961eb78ea17e1763ec98"
+    "retrieved": "2026-12-23",
+    "ons_release": "2026-12-15",
+    "bytes": 16797,
+    "sha256": "18775f1401176be40d653325be9b10e0b839f2508aad74fd5841a1b2cc9f8dbd"
   },
   {
     "file": "lf2s.csv",
     "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/timeseries/lf2s/lms",
-    "retrieved": "2026-12-12",
-    "ons_release": "2026-11-17",
-    "bytes": 16780,
-    "sha256": "9cddde00f0fe1a5fb998a406c4fb35a384d30beaca542d2693fd838e61c6a85e"
+    "retrieved": "2026-12-23",
+    "ons_release": "2026-12-15",
+    "bytes": 16797,
+    "sha256": "1ce87f975debf35567d96341025fc27b723af83886596655cf840460fede9db4"
   },
   {
     "file": "ap2y.csv",
     "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
-    "retrieved": "2026-12-12",
-    "ons_release": "2026-11-17",
-    "bytes": 7350,
-    "sha256": "2b1b2a26951783eb8a9dd21dfbf0e8a4bafce78014ece4e9dc9b2d1d8d02e474"
+    "retrieved": "2026-12-23",
+    "ons_release": "2026-12-15",
+    "bytes": 7366,
+    "sha256": "04982cca2fd0d324d66bb21b0a2ba901ac9fae91cc5cf8f8a21b23dd77b8524d"
   },
   {
     "file": "ons-terms-and-conditions.html",

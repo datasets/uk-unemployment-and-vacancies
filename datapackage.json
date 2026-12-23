@@ -1,8 +1,8 @@
 {
   "name": "uk-unemployment-and-vacancies",
   "title": "UK Unemployment, Employment and Vacancies, Monthly",
-  "description": "UK unemployment was 4.6% in July to September 2026, down from 5.2% the winter before, and there were 2.4 unemployed people for every vacancy, against about one in mid-2022. Monthly rolling three-month estimates from the Office for National Statistics: unemployment since 1971, youth unemployment since 1992, employment and inactivity rates, and vacancies since 2001.",
-  "version": "2026.11.17",
+  "description": "UK unemployment was 4.7% in August to October 2026, down from 5.2% the winter before, and there were 2.4 unemployed people for every vacancy, against about one in mid-2022. Monthly rolling three-month estimates from the Office for National Statistics: unemployment since 1971, youth unemployment since 1992, employment and inactivity rates, and vacancies since 2001.",
+  "version": "2026.12.15",
   "keywords": [
     "UK unemployment rate",
     "UK unemployment rate over time",
@@ -24,32 +24,32 @@
   ],
   "sources": [
     {
-      "title": "Office for National Statistics, Unemployment rate (aged 16 and over, seasonally adjusted) (MGSX), labour market statistics (LMS) release of 17 November 2026",
+      "title": "Office for National Statistics, Unemployment rate (aged 16 and over, seasonally adjusted) (MGSX), labour market statistics (LMS) release of 15 December 2026",
       "path": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms"
     },
     {
-      "title": "Office for National Statistics, Unemployed, aged 16 and over, thousands, seasonally adjusted (MGSC), labour market statistics (LMS) release of 17 November 2026",
+      "title": "Office for National Statistics, Unemployed, aged 16 and over, thousands, seasonally adjusted (MGSC), labour market statistics (LMS) release of 15 December 2026",
       "path": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsc/lms"
     },
     {
-      "title": "Office for National Statistics, Unemployment rate, aged 16 to 24, seasonally adjusted (MGWY), labour market statistics (LMS) release of 17 November 2026",
+      "title": "Office for National Statistics, Unemployment rate, aged 16 to 24, seasonally adjusted (MGWY), labour market statistics (LMS) release of 15 December 2026",
       "path": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgwy/lms"
     },
     {
-      "title": "Office for National Statistics, Employment rate (aged 16 to 64, seasonally adjusted) (LF24), labour market statistics (LMS) release of 17 November 2026",
+      "title": "Office for National Statistics, Employment rate (aged 16 to 64, seasonally adjusted) (LF24), labour market statistics (LMS) release of 15 December 2026",
       "path": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/lf24/lms"
     },
     {
-      "title": "Office for National Statistics, Economic inactivity rate, aged 16 to 64, seasonally adjusted (LF2S), labour market statistics (LMS) release of 17 November 2026",
+      "title": "Office for National Statistics, Economic inactivity rate, aged 16 to 64, seasonally adjusted (LF2S), labour market statistics (LMS) release of 15 December 2026",
       "path": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/timeseries/lf2s/lms"
     },
     {
-      "title": "Office for National Statistics, UK vacancies, thousands, seasonally adjusted (AP2Y), labour market statistics (LMS) release of 17 November 2026",
+      "title": "Office for National Statistics, UK vacancies, thousands, seasonally adjusted (AP2Y), labour market statistics (LMS) release of 15 December 2026",
       "path": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms"
     },
     {
-      "title": "ONS, Labour market overview, UK: November 2026",
-      "path": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/november2026"
+      "title": "ONS, Labour market overview, UK: December 2026",
+      "path": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
     },
     {
       "title": "ONS terms and conditions (Open Government Licence)",
@@ -58,7 +58,7 @@
   ],
   "upkeep": {
     "mode": "frozen",
-    "snapshot": "2026-12-12"
+    "snapshot": "2026-12-23"
   },
   "resources": [
     {
@@ -129,8 +129,8 @@
   "views": [
     {
       "name": "unemployment-rate",
-      "title": "UK unemployment was 4.6% in July-September 2026, up from 3.6% in 2022 but far below the 1980s peak of 11.9%",
-      "description": "Unemployment rate, people aged 16 and over, rolling three-month averages, January-March 1971 to July-September 2026. Office for National Statistics, series MGSX.",
+      "title": "UK unemployment was 4.7% in August-October 2026, up from 3.6% in 2022 but far below the 1980s peak of 11.9%",
+      "description": "Unemployment rate, people aged 16 and over, rolling three-month averages, January-March 1971 to August-October 2026. Office for National Statistics, series MGSX.",
       "resources": [
         "labour-market-monthly"
       ],
@@ -207,9 +207,9 @@
             ],
             "staticData": [
               {
-                "d": "2026-09-30",
-                "v": 4.6,
-                "label": "4.6%"
+                "d": "2026-10-31",
+                "v": 4.7,
+                "label": "4.7%"
               }
             ],
             "x": "d",
@@ -224,8 +224,8 @@
     },
     {
       "name": "unemployed-per-vacancy",
-      "title": "In July-September 2026 there were 2.4 unemployed people for every vacancy, up from about one in mid-2022",
-      "description": "Unemployed people aged 16 and over divided by job vacancies, rolling three-month averages, April-June 2001 to July-September 2026. Office for National Statistics, series MGSC and AP2Y.",
+      "title": "In August-October 2026 there were 2.4 unemployed people for every vacancy, up from about one in mid-2022",
+      "description": "Unemployed people aged 16 and over divided by job vacancies, rolling three-month averages, April-June 2001 to August-October 2026. Office for National Statistics, series MGSC and AP2Y.",
       "resources": [
         "labour-market-monthly"
       ],
@@ -266,7 +266,7 @@
             "tip": true,
             "filter": [
               {
-                "field": "vacancies_thousands",
+                "field": "unemployed_per_vacancy",
                 "gt": 0
               }
             ]
