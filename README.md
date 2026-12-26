@@ -8,10 +8,6 @@ UK unemployment was 4.7% in August to October 2026, down from 5.2% the winter be
 - **Youth unemployment is up from 9.3% to 14.9%.** The rate for ages 16 to 24 was 14.9% in August to October 2026, against 9.3% in mid-2022, the lowest since the series began in 1992. The peak was 22.5% in late 2011.
 - **Employment is about a point below its record.** 75.3% of people aged 16 to 64 were in work, against a record 76.5% just before the pandemic; 20.9% were economically inactive (neither in work nor unemployed: not looking for work, or not able to start), against a low of 20.3%.
 
-## Stories from this data
-
-- [Why did job openings at the UK’s smallest firms drop 40%?](https://datahub.io/blog/uk-jobs-market): Vacancies at the UK’s smallest firms fell 40% from late 2025 to October 2026.
-
 ## Data
 
 `data/labour-market-monthly.csv`: one row per rolling three-month period, from January to March 1971 to September to November 2026 (669 rows). Columns:
