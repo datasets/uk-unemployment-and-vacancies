@@ -5,7 +5,7 @@ UK unemployment was 4.7% in August to October 2026, down from 5.2% the winter be
 - **Unemployment rose for three years, then eased.** It fell to 3.6% in mid-2022, the lowest since 1974, rose to 5.2% in October to December 2025, and was 4.7% in August to October 2026: about 1.7 million people. The 1980s peak was 11.9% (3.3 million people) in 1984; after the 2008 crash it reached 8.5% in 2011.
 - **Vacancies are back below their pre-pandemic level.** There were 704,000 in September to November 2026, against 808,000 just before the pandemic and 1.3 million at the 2022 peak. The month before they were at 695,000, the lowest since 2014 outside the pandemic.
 - **2.4 unemployed people per vacancy** in August to October 2026. In mid-2022 there were briefly more vacancies than unemployed people (0.98 per vacancy in May to July 2022). The ratio is now back where it was before the 2008 crash (2.4 in 2007); its peak was 5.9 in late 2011.
-- **Youth unemployment is up from 9.3% to 14.9%.** The rate for ages 16 to 24 was 14.9% in August to October 2026, against 9.3% in mid-2022, the lowest since the series began in 1992. The peak was 22.5% in late 2011.
+- **Youth unemployment is 14.9%, down from 16.4% in the summer.** The rate for ages 16 to 24 rose from 9.3% in mid-2022, the lowest since the series began in 1992, to 16.4% in May to July 2026, the highest since late 2014, and was 14.9% in August to October 2026. The peak was 22.5% in late 2011.
 - **Employment is about a point below its record.** 75.3% of people aged 16 to 64 were in work, against a record 76.5% just before the pandemic; 20.9% were economically inactive (neither in work nor unemployed: not looking for work, or not able to start), against a low of 20.3%.
 
 ## Data
